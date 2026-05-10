@@ -9,7 +9,7 @@ namespace ASSgimnt04_EFCore
         {
 
             BankDbContext context = new BankDbContext();
-            #region Part02 seeding data for manger and branch
+            #region Part02 seeding data into manger and branch
 
 
             //var branch01 = new Branch
